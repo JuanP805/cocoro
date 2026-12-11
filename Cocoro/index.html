@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>corazón ❤️❤️❤️</title>
+  <meta name="author" content="zero">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="box">
+    <canvas id="pinkboard"></canvas>
+  </div>
+
+  <!-- Aviso discreto: solo aparece si el navegador bloquea el sonido automático -->
+  <div id="hint">toca la pantalla para activar la música</div>
+
+  <!-- La música está en la carpeta "musica". Nombra tu archivo "cancion" (mp3, m4a, wav u ogg) -->
+  <audio id="player" loop preload="auto" autoplay>
+    <source src="musica/cancion.mp3" type="audio/mpeg">
+    <source src="musica/cancion.m4a" type="audio/mp4">
+    <source src="musica/cancion.wav" type="audio/wav">
+    <source src="musica/cancion.ogg" type="audio/ogg">
+  </audio>
+
+  <script src="./script.js"></script>
+</body>
+</html>
